@@ -1,0 +1,77 @@
+# Página Web Constructora
+
+Página web profesional para empresa constructora con formulario de contacto seguro y responsive design.
+
+## Requisitos previos
+
+- Servidor web con PHP (para procesar formulario)
+- Certificado SSL (HTTPS obligatorio)
+- Claves de reCAPTCHA v3
+
+## Configuración
+
+1. **reCAPTCHA v3:**
+   - Registra tu sitio en [Google reCAPTCHA](https://www.google.com/recaptcha/admin/create)
+   - Reemplaza `TU_SITE_KEY` en el archivo HTML y en el JavaScript
+
+2. **Endpoint del formulario:**
+   - Configura el archivo `contact-form.php` en tu servidor
+   - Actualiza el atributo `action` del formulario en el HTML si es necesario
+
+3. **Configuración del servidor:**
+   - Recomendado: Configura las siguientes cabeceras de seguridad:
+     ```
+     Content-Security-Policy: default-src 'self'; script-src 'self' https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; frame-src https://www.google.com/recaptcha/
+     X-Content-Type-Options: nosniff
+     X-Frame-Options: DENY
+     X-XSS-Protection: 1; mode=block
+     Referrer-Policy: strict-origin-when-cross-origin
+     ```
+
+## Estructura de archivos
+
+- `index.html` - Página principal
+- `css/estilos.css` - Estilos CSS
+- `js/scripts.js` - Funcionalidades JavaScript
+- `images/` - Carpeta para imágenes y recursos visuales
+- `contact-form.php` - Endpoint para procesar formulario (opcional)
+
+## Personalización
+
+1. **Contenido:**
+   - Actualiza textos, imágenes y datos de contacto
+   - Modifica los servicios y proyectos según tu portafolio
+
+2. **Diseño:**
+   - Edita los colores en las variables CSS
+   - Ajusta estilos según tus preferencias
+
+3. **Funcionalidades:**
+   - Implementa el backend para el formulario de contacto
+   - Configura el botón de WhatsApp con tu número
+
+## Recomendaciones de hosting
+
+- **Opciones recomendadas:**
+  - SiteGround
+  - Kinsta
+  - AWS Lightsail
+  - DigitalOcean
+  - Hostinger (para proyectos pequeños)
+
+- **Configuración mínima:**
+  - PHP 7.4+
+  - HTTPS obligatorio
+  - Soporte para reescritura de URLs (para URLs limpias)
+
+## Notas de seguridad
+
+1. **Protección del formulario:**
+   - Implementa validación en el backend
+   - Usa el token CSRF generado
+   - Verifica el token de reCAPTCHA en el servidor
+
+2. **Protección del sitio:**
+   - Mantén el CMS y plugins actualizados
+   - Usa contraseñas seguras
+   - Realiza copias de seguridad periódicas

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Constructora especializada en edificaciones sostenibles y de alta calidad. Más de 20 años de experiencia en el sector.">
+    <meta name="keywords" content="construcción, constructora, edificios, proyectos, arquitectura">
+    <meta name="author" content="Constructora Ejemplo">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Security Headers -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; frame-src https://www.google.com/recaptcha/">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+    
+    <title>Constructora Ejemplo | Construcciones de Calidad</title>
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="css/estilos.css" as="style">
+    <link rel="preload" href="js/scripts.js" as="script">
+    <link rel="preload" href="images/hero-image.webp" as="image">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="estilos.css">
+    
+    <!-- reCAPTCHA -->
+    <script src="https://www.google.com/recaptcha/api.js?render=TU_SITE_KEY"></script>
+</head>
+<body>
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/5215512345678?text=Hola,%20me%20interesan%20sus%20servicios%20de%20construcción" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+        <img src="images/whatsapp-icon.svg" alt="WhatsApp" loading="lazy">
+    </a>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="Constructora Ejemplo" width="180" height="60" loading="lazy">
+            </a>
+            
+            <button class="menu-toggle" id="menuToggle" aria-label="Menú" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <nav class="nav" id="mainNav">
+                <ul>
+                    <li><a href="#inicio" class="active">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Construyendo el futuro con excelencia</h1>
+                <p>Más de 20 años creando espacios que inspiran y perduran.</p>
+                <a href="#contacto" class="btn btn-primary">Solicitar presupuesto</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="images/hero-image.webp" alt="Edificio moderno construido por nuestra empresa" loading="lazy">
+        </div>
+    </section>
+
+    <!-- Servicios Section -->
+    <section class="servicios" id="servicios">
+        <div class="container">
+            <h2>Nuestros Servicios</h2>
+            <p class="section-description">Ofrecemos soluciones integrales para cada etapa de tu proyecto.</p>
+            
+            <div class="servicios-grid">
+                <div class="servicio-card">
+                    <div class="servicio-icon">
+                        <img src="images/icon-construccion.svg" alt="Icono construcción" loading="lazy">
+                    </div>
+                    <h3>Construcción Civil</h3>
+                    <p>Edificaciones comerciales y residenciales con los más altos estándares de calidad.</p>
+                </div>
+                
+                <div class="servicio-card">
+                    <div class="servicio-icon">
+                        <img src="images/icon-remodelacion.svg" alt="Icono remodelación" loading="lazy">
+                    </div>
+                    <h3>Remodelaciones</h3>
+                    <p>Transformamos espacios existentes para adaptarlos a nuevas necesidades y estéticas.</p>
+                </div>
+                
+                <div class="servicio-card">
+                    <div class="servicio-icon">
+                        <img src="images/icon-diseno.svg" alt="Icono diseño" loading="lazy">
+                    </div>
+                    <h3>Diseño Arquitectónico</h3>
+                    <p>Proyectos personalizados que combinan funcionalidad, estética y sostenibilidad.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyectos Section -->
+    <section class="proyectos" id="proyectos">
+        <div class="container">
+            <h2>Proyectos Realizados</h2>
+            <p class="section-description">Algunos de nuestros trabajos más destacados.</p>
+            
+            <div class="proyectos-grid">
+                <div class="proyecto-card">
+                    <img src="images/proyectos/proyecto1.webp" alt="Edificio residencial Torre Verde" loading="lazy">
+                    <div class="proyecto-info">
+                        <h3>Torre Verde</h3>
+                        <p>Edificio residencial con certificación LEED Gold</p>
+                    </div>
+                </div>
+                
+                <div class="proyecto-card">
+                    <img src="images/proyectos/proyecto2.webp" alt="Centro comercial Plaza Moderna" loading="lazy">
+                    <div class="proyecto-info">
+                        <h3>Plaza Moderna</h3>
+                        <p>Centro comercial con 25,000 m² construidos</p>
+                    </div>
+                </div>
+                
+                <div class="proyecto-card">
+                    <img src="images/proyectos/proyecto3.webp" alt="Remodelación Hotel Paradiso" loading="lazy">
+                    <div class="proyecto-info">
+                        <h3>Hotel Paradiso</h3>
+                        <p>Remodelación completa de hotel 5 estrellas</p>
+                    </div>
+                </div>
+                
+                <div class="proyecto-card">
+                    <img src="images/proyectos/proyecto4.webp" alt="Conjunto habitacional Bosque Alto" loading="lazy">
+                    <div class="proyecto-info">
+                        <h3>Bosque Alto</h3>
+                        <p>Conjunto habitacional de 120 departamentos</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="#contacto" class="btn btn-secondary">Ver más proyectos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nosotros Section -->
+    <section class="nosotros" id="nosotros">
+        <div class="container">
+            <div class="nosotros-content">
+                <h2>Sobre Nosotros</h2>
+                <p>Fundada en 2001, Constructora Ejemplo se ha consolidado como líder en el sector de la construcción gracias a nuestro compromiso con la calidad, la innovación y la satisfacción del cliente.</p>
+                
+                <div class="nosotros-stats">
+                    <div class="stat">
+                        <span class="stat-number">150+</span>
+                        <span class="stat-label">Proyectos completados</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">25</span>
+                        <span class="stat-label">Premios de diseño</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Clientes satisfechos</span>
+                    </div>
+                </div>
+                
+                <h3>Nuestro Equipo</h3>
+                <p>Contamos con un equipo multidisciplinario de arquitectos, ingenieros y especialistas en construcción comprometidos con la excelencia en cada proyecto.</p>
+            </div>
+            
+            <div class="nosotros-image">
+                <img src="images/equipo.webp" alt="Nuestro equipo de trabajo" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section class="contacto" id="contacto">
+        <div class="container">
+            <h2>Contáctanos</h2>
+            <p class="section-description">Estamos listos para hacer realidad tu proyecto. Escríbenos y te responderemos en menos de 24 horas.</p>
+            
+            <div class="contacto-grid">
+                <div class="contacto-info">
+                    <h3>Información de contacto</h3>
+                    
+                    <div class="contacto-item">
+                        <img src="images/icon-ubicacion.svg" alt="Icono ubicación" loading="lazy">
+                        <div>
+                            <h4>Oficina Central</h4>
+                            <p>Av. Constructores 123, Ciudad Ejemplo</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contacto-item">
+                        <img src="images/icon-telefono.svg" alt="Icono teléfono" loading="lazy">
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p><a href="tel:+525512345678">+52 55 1234 5678</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contacto-item">
+                        <img src="images/icon-email.svg" alt="Icono email" loading="lazy">
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:contacto@constructora.com">contacto@constructora.com</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contacto-redes">
+                        <h4>Síguenos</h4>
+                        <div class="redes-sociales">
+                            <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                                <img src="images/icon-facebook.svg" alt="Facebook" loading="lazy">
+                            </a>
+                            <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                                <img src="images/icon-instagram.svg" alt="Instagram" loading="lazy">
+                            </a>
+                            <a href="#" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                                <img src="images/icon-linkedin.svg" alt="LinkedIn" loading="lazy">
+                            </a>
+                            <a href="#" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                                <img src="images/icon-youtube.svg" alt="YouTube" loading="lazy">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contacto-form">
+                    <form id="formularioContacto" method="POST" action="contact-form.php">
+                        <input type="hidden" name="csrf_token" id="csrf_token" value="">
+                        
+                        <div class="form-group">
+                            <label for="nombre">Nombre completo*</label>
+                            <input type="text" id="nombre" name="nombre" required aria-required="true">
+                            <span class="error-message" id="nombre-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Correo electrónico*</label>
+                            <input type="email" id="email" name="email" required aria-required="true">
+                            <span class="error-message" id="email-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="telefono">Teléfono</label>
+                            <input type="tel" id="telefono" name="telefono">
+                            <span class="error-message" id="telefono-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="asunto">Asunto*</label>
+                            <select id="asunto" name="asunto" required aria-required="true">
+                                <option value="">Seleccione un asunto</option>
+                                <option value="cotizacion">Solicitud de cotización</option>
+                                <option value="proyecto">Consulta sobre proyecto</option>
+                                <option value="empleo">Oportunidades de empleo</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                            <span class="error-message" id="asunto-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje*</label>
+                            <textarea id="mensaje" name="mensaje" rows="5" required aria-required="true"></textarea>
+                            <span class="error-message" id="mensaje-error"></span>
+                        </div>
+                        
+                        <input type="hidden" id="recaptcha_response" name="recaptcha_response">
+                        
+                        <button type="submit" class="btn btn-primary" id="submitBtn">Enviar mensaje</button>
+                        
+                        <div class="form-feedback" id="formFeedback"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="images/logo-blanco.svg" alt="Constructora Ejemplo" class="footer-logo" loading="lazy">
+                    <p>Construyendo sueños, creando realidades.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Enlaces rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#proyectos">Proyectos</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#">Construcción Civil</a></li>
+                        <li><a href="#">Remodelaciones</a></li>
+                        <li><a href="#">Diseño Arquitectónico</a></li>
+                        <li><a href="#">Consultoría</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <address>
+                        <p>Av. Constructores 123<br>Ciudad Ejemplo, CP 12345</p>
+                        <p><a href="tel:+525512345678">+52 55 1234 5678</a></p>
+                        <p><a href="mailto:contacto@constructora.com">contacto@constructora.com</a></p>
+                    </address>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Constructora Ejemplo. Todos los derechos reservados.</p>
+                <div class="footer-legal">
+                    <a href="#">Política de privacidad</a>
+                    <a href="#">Términos de servicio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="scripts.js"></script>
+</body>
+</html>
